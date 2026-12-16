@@ -1,0 +1,56 @@
+.taskhistory-container {
+  display: flex;
+  min-height: 100vh;
+  /* background-color: #f9fbfd; */
+  padding:20px;
+}
+
+.taskhistory-content {
+  flex-grow: 1;
+margin-left: 20px;
+margin-top: 20px;
+padding: 24px;
+background: rgba(255, 255, 255, 0.1); /* semi-transparent white */
+border-radius: 10px;
+box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(10px);
+-webkit-backdrop-filter: blur(10px);
+border: 1px solid rgba(255, 255, 255, 0.18);
+
+}
+
+.task-title {
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.task-header-card {
+  background-color: #d8e4f05f;
+  border-radius: 10px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.03);
+}
+
+.history-date-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d3e50;
+  background-color: #f0f4f8;
+  padding: 8px 14px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.participant-card {
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+}
+
+.participant-notes-box {
+  min-height: 60px;
+  background-color: #eaeef3;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 4px;
+  font-size: 15px;
+}

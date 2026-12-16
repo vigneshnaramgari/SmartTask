@@ -1,0 +1,113 @@
+/* Import fonts (already in global styles assumed) */
+
+/* Container wrapping whole page content (after Navbar) */
+.tasklist-container {
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+  gap:20px;
+  /* background-color: #f5f8fc; */
+  min-height: calc(100vh - 64px); /* assuming navbar height is 64px */
+}
+
+/* Main content wrapper (right of sidebar) */
+.tasklist-background {
+  flex-grow: 1;
+  background: rgba(87, 128, 165, 0.25); /* More transparent */
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 20px;
+  margin-left: 20px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.10);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Page title */
+.tasklist-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Add Task Button */
+.add-task-btn {
+  font-size: 0.95rem;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(13, 110, 253, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.add-task-btn:hover {
+  background-color: #0b5ed7;
+}
+
+/* Table */
+.tasklist-table {
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* Table Header */
+.tasklist-table thead {
+  background-color: #e8f0fe;
+  color: #333;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Table cells */
+.tasklist-table td,
+.tasklist-table th {
+  padding: 12px 16px;
+  font-size: 15px;
+  vertical-align: middle;
+}
+
+/* Button in cells */
+/* .tasklist-table .btn {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 6px;
+} */
+
+/* Text-muted message row */
+.tasklist-table .text-muted {
+  font-style: italic;
+  font-size: 14px;
+  padding: 20px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tasklist-container {
+    flex-direction: column;
+  }
+
+  .tasklist-background {
+    margin-left: 0;
+    margin-top: 20px;
+    padding: 20px;
+  }
+
+  .add-task-btn {
+    font-size: 0.85rem;
+    padding: 6px 12px;
+  }
+
+  .tasklist-title {
+    font-size: 1.5rem;
+  }
+
+  .tasklist-table td,
+  .tasklist-table th {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
